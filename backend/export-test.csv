@@ -1,0 +1,3 @@
+nom,telephone,date,heure_arrivee,statut_fraude
+"Jean Konan","+2250700000001","Sat Aug 01 2026 00:00:00 GMT+0000 (Greenwich Mean Time)","Sat Aug 01 2026 07:00:00 GMT+0000 (Greenwich Mean Time)","normal"
+"Jean Konan","+2250700000001","Sat Aug 01 2026 00:00:00 GMT+0000 (Greenwich Mean Time)","Sat Aug 01 2026 06:55:00 GMT+0000 (Greenwich Mean Time)","rejete"
